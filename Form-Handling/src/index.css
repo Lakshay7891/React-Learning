@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #111;
+  color: #fff;
+  /* background-color: orange; */
+}
+
+h1 {
+  font-size: 60px;
+  text-align: center;
+}
+
+form,
+input {
+  padding: 10px;
+  outline: none;
+  font-size: 20px;
+}
+
+.f {
+  background-color: orange;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  outline: none;
+}
+
+button {
+  font-size: 30px;
+  font-size: bold;
+  outline: none;
+  cursor: pointer;
+}
+
+.i {
+  /* background-color: orange; */
+  object-fit: cover;
+  height: 200px;
+  width: 200px;
+  border-radius: 10px;
+}
+
+.ii {
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  width: 100%;
+  background-color: orange;
+}
